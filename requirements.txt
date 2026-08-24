@@ -1,0 +1,5 @@
+# PULSEMETRIC
+# No third-party Python packages are required.
+# The application uses Python's standard library:
+# http.server, socketserver, sqlite3, json, urllib.parse,
+# os, csv, io, datetime, hashlib
